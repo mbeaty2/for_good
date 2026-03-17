@@ -1,0 +1,97 @@
+{
+  "valence": [
+    {
+      "min": 0.0,
+      "max": 0.33,
+      "mood": "melancholic",
+      "art_movements": ["romanticism", "symbolism"],
+      "keywords": ["night", "solitude", "mourning", "shadow"]
+    },
+    {
+      "min": 0.33,
+      "max": 0.66,
+      "mood": "reflective",
+      "art_movements": ["realism", "impressionism"],
+      "keywords": ["landscape", "portrait", "daily life"]
+    },
+    {
+      "min": 0.66,
+      "max": 1.0,
+      "mood": "joyful",
+      "art_movements": ["fauvism", "pop art"],
+      "keywords": ["festival", "dance", "celebration", "bright"]
+    }
+  ],
+
+  "energy": [
+    {
+      "min": 0.0,
+      "max": 0.33,
+      "style": "minimal",
+      "keywords": ["still life", "quiet", "meditation"]
+    },
+    {
+      "min": 0.33,
+      "max": 0.66,
+      "style": "balanced",
+      "keywords": ["landscape", "interior"]
+    },
+    {
+      "min": 0.66,
+      "max": 1.0,
+      "style": "dynamic",
+      "keywords": ["battle", "movement", "dramatic", "action"]
+    }
+  ],
+
+  "tempo": [
+    {
+      "min": 0,
+      "max": 80,
+      "composition": "slow",
+      "keywords": ["sleep", "dream", "evening", "rest"]
+    },
+    {
+      "min": 80,
+      "max": 120,
+      "composition": "moderate",
+      "keywords": ["daily life", "market", "walking"]
+    },
+    {
+      "min": 120,
+      "max": 250,
+      "composition": "fast",
+      "keywords": ["dance", "festival", "hunt", "celebration"]
+    }
+  ],
+
+  "acousticness": [
+    {
+      "min": 0.0,
+      "max": 0.5,
+      "style": "modern",
+      "art_movements": ["abstract", "modernism"]
+    },
+    {
+      "min": 0.5,
+      "max": 1.0,
+      "style": "traditional",
+      "art_movements": ["renaissance", "baroque"]
+    }
+  ],
+
+  "instrumentalness": [
+    {
+      "min": 0.0,
+      "max": 0.5,
+      "subject": "human-centered",
+      "keywords": ["portrait", "crowd", "performance"]
+    },
+    {
+      "min": 0.5,
+      "max": 1.0,
+      "subject": "atmospheric",
+      "keywords": ["landscape", "nature", "sky", "water"]
+    }
+  ]
+}
